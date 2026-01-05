@@ -270,4 +270,24 @@
       }
     }
   }
+  
+  #create-event {
+    @apply flex flex-col gap-6;
+
+    form {
+      @apply flex flex-col gap-6;
+
+      div {
+        @apply flex flex-col gap-2;
+
+        input {
+          @apply bg-dark-200 rounded-[6px] px-5 py-2.5;
+        }
+      }
+
+      button {
+        @apply bg-primary hover:bg-primary/90 w-full cursor-pointer items-center justify-center rounded-[6px] px-4 py-2.5 text-lg font-semibold text-black;
+      }
+    }
+  }
 }
